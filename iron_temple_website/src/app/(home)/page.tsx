@@ -1,6 +1,5 @@
 import { site } from "@/lib/content";
 import { Crest } from "@/components/Logo";
-import { Picture } from "@/components/Media";
 
 const options = [
   {
@@ -9,7 +8,7 @@ const options = [
     label: "Option 1",
     name: "Forged in Iron",
     brief: "Dark, bold and high-energy. Iron textures, red light and a big hero with gym videos.",
-    photo: "racks-red",
+    preview: "/previews/option-a.jpg",
   },
   {
     key: "b",
@@ -17,7 +16,7 @@ const options = [
     label: "Option 2",
     name: "Four Pillars",
     brief: "Big condensed type and animated rings that tell the story of strength, endurance, balance and community.",
-    photo: "floor-people",
+    preview: "/previews/option-b.jpg",
   },
   {
     key: "c",
@@ -25,7 +24,7 @@ const options = [
     label: "Option 3",
     name: "Find Your Path",
     brief: "Light and interactive. Visitors pick a goal and the page builds their week, plan and free-trial pass.",
-    photo: "turf-bag",
+    preview: "/previews/option-c.jpg",
   },
 ] as const;
 
@@ -46,7 +45,8 @@ export default function ChooseDesign() {
           <li key={o.key}>
             <a href={o.href} className={`hm-card hm-card-${o.key}`}>
               <span className="hm-media" aria-hidden>
-                <Picture id={o.photo} alt="" sizes="(min-width: 900px) 33vw, 100vw" eager />
+                {/* eslint-disable-next-line @next/next/no-img-element -- static export; screenshot of the option's homepage */}
+                <img className="media-el" src={o.preview} alt="" width={1440} height={900} />
               </span>
               <span className="hm-body">
                 <span className="hm-label">{o.label}</span>
