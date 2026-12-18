@@ -1,0 +1,12 @@
+{
+  "name": "the-iron-temple",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Live gym website: occupancy, class booking, leaderboard, admin console. Zero dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=18" }
+}

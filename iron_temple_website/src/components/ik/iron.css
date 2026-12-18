@@ -1,0 +1,106 @@
+/* ── Iron Temple theme layer for Option 2 (on top of the ported IKIGAI Direction A styles) ── */
+
+/* crest in the logo (shared vector from @/components/Logo) */
+/* official medallion, big in the left corner (shrinks a little once the nav turns solid) */
+.logo { gap: 14px; }
+.logo-mark { width: 64px; height: 64px; transition: width 0.4s var(--ease), height 0.4s var(--ease); }
+.ik-crest { width: 100%; height: 100%; display: block; object-fit: contain; filter: drop-shadow(0 0 1px rgb(242 238 230 / 0.35)) drop-shadow(0 6px 14px rgb(0 0 0 / 0.6)); }
+.logo-word { font-size: 30px; letter-spacing: 0.12em; white-space: nowrap; transition: font-size 0.4s var(--ease); }
+.logo-sub { font-size: 10px; }
+.nav.is-solid .logo-mark { width: 50px; height: 50px; }
+.nav.is-solid .logo-word { font-size: 24px; }
+@media (max-width: 640px) {
+  .logo { gap: 10px; }
+  .logo-mark, .nav.is-solid .logo-mark { width: 46px; height: 46px; }
+  .logo-word, .nav.is-solid .logo-word { font-size: 21px; }
+  .nav .logo-sub { display: none; }
+}
+/* Venn centre: the medallion sits on the red core instead of a word */
+.v-name.v-name-logo { left: 34%; right: auto; top: 34%; width: 32%; aspect-ratio: 1; transform: none; text-shadow: none; }
+.v-name-logo img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 0 1.4cqw rgb(0 0 0 / 0.55)); }
+
+/* Devanagari accents need a touch more line height than kanji */
+.jp, [lang="hi"] { line-height: 1.25; }
+.hero-kanji { letter-spacing: 0.08em; }
+.hanko { font-size: 13px; line-height: 1.2; }
+.ken-kanji { font-size: clamp(120px, 20vw, 320px); right: 0; white-space: nowrap; }
+
+/* temple switch (nav, plans, visit) */
+.bt { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: rgb(10 10 10 / 0.55); backdrop-filter: blur(8px); }
+.bt button { display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px; border: 0; border-radius: 999px; background: none; color: var(--ash); font: 600 11px/1 var(--ff-mono), monospace; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: background 0.25s, color 0.25s; }
+.bt button:hover { color: var(--washi); }
+.bt button.is-on { background: var(--sun); color: #fff; }
+.bt button:focus-visible { outline: 2px solid var(--washi); outline-offset: 2px; }
+.bt-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--ash); }
+.bt-dot[data-state="open"] { background: #3ddc84; box-shadow: 0 0 8px #3ddc84; }
+.bt button.is-on .bt-dot[data-state="closed"] { background: rgb(255 255 255 / 0.5); }
+.nav-bt { margin-right: 10px; }
+@media (max-width: 1180px) { .nav-bt { display: none; } }
+.nav-menu-bt { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 18px; }
+[data-tone="paper"] .bt, .tribe-light .bt { background: rgb(242 238 230 / 0.8); border-color: var(--line-paper); }
+.pl-bt, .vs-bt { margin-top: 18px; }
+
+/* trial pass extras */
+.field-hint { margin-top: 6px; font-size: 12px; opacity: 0.8; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.ticket-pledge { margin-top: 10px; font-family: var(--ff-display), Impact, sans-serif; font-size: 20px; letter-spacing: 0.04em; text-transform: uppercase; }
+.pl-was { margin-left: 8px; font-size: 0.45em; opacity: 0.55; }
+
+/* founders */
+.ken-note { margin-top: 14px; font-size: 13px; color: var(--ash); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; max-width: 52ch; }
+
+/* trainers: reels fill the portrait frame */
+.ss-ink video.ss-photo, .ss-ink .ss-photo video { width: 100%; height: 100%; object-fit: cover; }
+.ss-handle { font-family: var(--ff-mono), monospace; font-size: 12px; color: var(--sun); margin-top: 2px; }
+
+/* reviews: real quotes */
+.pf-theme blockquote { margin: 0 0 14px; }
+.pf-theme blockquote p { font-size: 15px; line-height: 1.55; }
+.pf-stars { color: var(--sun); letter-spacing: 0.1em; font-size: 0.85em; }
+.pf-when { font-size: 12px; color: var(--ash); margin-top: 2px; }
+.pf-topic-list { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.pf-topic-list li { padding: 6px 10px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; }
+.pf-topic-list b { color: var(--sun); margin-left: 4px; }
+
+/* visit card */
+.vs-card { margin-top: 18px; display: grid; gap: 8px; font-size: 15px; }
+.vs-name { font-family: var(--ff-display), Impact, sans-serif; font-size: 22px; letter-spacing: 0.02em; }
+.vs-stage { margin-left: 8px; font: 600 11px/1 var(--ff-mono), monospace; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sun); vertical-align: middle; }
+.vs-hours { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+.vs-hours li { display: flex; justify-content: space-between; gap: 16px; max-width: 360px; border-bottom: 1px dashed var(--line); padding-bottom: 4px; }
+.vs-note { font-size: 13px; color: var(--ash); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.vs-photo picture, .vs-photo .media-el { width: 100%; height: 100%; object-fit: cover; display: block; }
+.footer-motto { font-size: 13px; color: var(--ash); margin-top: 4px; }
+
+/* keep the floating WhatsApp clear of the bottom-centre design switch on phones */
+@media (max-width: 640px) { .fab-wa, .circle-progress { bottom: 76px; } }
+
+/* Devanagari must not be letter-spaced (it breaks conjuncts) or stacked upright in vertical text */
+.jp, [lang="hi"], .micro-kanji .jp, .lk-sign .jp { letter-spacing: 0 !important; }
+.pg-tanzaku, .lk-kanji, .hero-kanji { text-orientation: mixed !important; letter-spacing: 0 !important; }
+
+/* progress badge: just the four rings until hovered / focused, so it never sits over copy */
+@media (min-width: 1024px) {
+  .circle-progress ul { display: none; }
+  .circle-progress:hover ul, .circle-progress:focus-within ul { display: flex; }
+}
+
+/* hero: the long outline line stays on one row at every width */
+.hero-title .hero-line.outline { white-space: nowrap; font-size: min(0.6em, 11.5vw); }
+
+/* phones: "FITNESS" is longer than "IKIGAI", so the capsules go under it */
+@media (max-width: 767px) {
+  .hero-row { flex-direction: column; align-items: flex-start; }
+  .hero-row .hero-line.is-ember { white-space: nowrap; font-size: min(1em, 25vw); }
+  .hero-caps { margin-top: 10px; }
+}
+
+/* at the footer the contact rings take over: corner badges step aside */
+html.at-footer .fab-wa, html.at-footer .circle-progress { opacity: 0; transform: translateY(16px); pointer-events: none; transition: opacity 0.3s, transform 0.3s; }
+
+/* footer wordmark carries the full name: keep it on one line and scale it to fit beside the rings */
+.ft-word { white-space: nowrap; font-size: clamp(40px, 4.4vw, 96px); }
+@media (max-width: 767px) { .ft-word { font-size: min(13vw, 56px); } }
+
+/* pillars centre: the official medallion instead of the word */
+.ph-centre .ph-centre-logo { display: block; width: 88%; aspect-ratio: 1; }
+.ph-centre-logo img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 4px 10px rgb(0 0 0 / 0.55)); }

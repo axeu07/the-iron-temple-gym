@@ -1,0 +1,64 @@
+{
+  "gym": {
+    "name": "The Iron Temple",
+    "tagline": "Forged daily.",
+    "capacity": 120,
+    "address": "88 Foundry Lane",
+    "phone": "(555) 010-4477",
+    "hours": [
+      ["07:00", "20:00"],
+      ["05:00", "23:00"],
+      ["05:00", "23:00"],
+      ["05:00", "23:00"],
+      ["05:00", "23:00"],
+      ["05:00", "22:00"],
+      ["07:00", "21:00"]
+    ],
+    "plans": [
+      { "id": "acolyte", "name": "Acolyte", "price": 39, "perks": ["Off-peak access", "Open gym floor", "1 class / week"] },
+      { "id": "disciple", "name": "Disciple", "price": 69, "perks": ["24/7 floor access", "Unlimited classes", "Sauna & recovery"], "featured": true },
+      { "id": "high-priest", "name": "High Priest", "price": 149, "perks": ["Everything in Disciple", "4 PT sessions / month", "Nutrition coaching"] }
+    ]
+  },
+  "trainers": [
+    { "id": "t1", "name": "Rhea Castillo", "specialty": "Powerlifting", "bio": "National-level deadlifter. Turns nervous beginners into barbell people." },
+    { "id": "t2", "name": "Dante Okafor", "specialty": "Conditioning", "bio": "Former sprinter. His intervals are short. They are not easy." },
+    { "id": "t3", "name": "Mira Hollis", "specialty": "Olympic Lifting", "bio": "Coaches the snatch and the clean & jerk with a patient eye for detail." },
+    { "id": "t4", "name": "Sam Petrov", "specialty": "Mobility & Recovery", "bio": "Keeps the Temple moving well enough to keep lifting heavy." }
+  ],
+  "classes": [
+    { "id": "c1", "title": "Dawn Forge", "coach": "t2", "day": 1, "start": "06:00", "duration": 45, "capacity": 20, "intensity": "High" },
+    { "id": "c2", "title": "Barbell Basics", "coach": "t1", "day": 1, "start": "18:00", "duration": 60, "capacity": 14, "intensity": "Medium" },
+    { "id": "c3", "title": "Mobility Flow", "coach": "t4", "day": 1, "start": "19:30", "duration": 45, "capacity": 18, "intensity": "Low" },
+    { "id": "c4", "title": "Olympic Hour", "coach": "t3", "day": 2, "start": "06:30", "duration": 60, "capacity": 12, "intensity": "Medium" },
+    { "id": "c5", "title": "Iron Circuit", "coach": "t2", "day": 2, "start": "12:15", "duration": 40, "capacity": 20, "intensity": "High" },
+    { "id": "c6", "title": "Strength Club", "coach": "t1", "day": 2, "start": "18:30", "duration": 75, "capacity": 16, "intensity": "High" },
+    { "id": "c7", "title": "Dawn Forge", "coach": "t2", "day": 3, "start": "06:00", "duration": 45, "capacity": 20, "intensity": "High" },
+    { "id": "c8", "title": "Mobility Flow", "coach": "t4", "day": 3, "start": "12:15", "duration": 45, "capacity": 18, "intensity": "Low" },
+    { "id": "c9", "title": "Barbell Basics", "coach": "t1", "day": 3, "start": "18:00", "duration": 60, "capacity": 14, "intensity": "Medium" },
+    { "id": "c10", "title": "Olympic Hour", "coach": "t3", "day": 4, "start": "06:30", "duration": 60, "capacity": 12, "intensity": "Medium" },
+    { "id": "c11", "title": "Iron Circuit", "coach": "t2", "day": 4, "start": "17:30", "duration": 40, "capacity": 20, "intensity": "High" },
+    { "id": "c12", "title": "Strength Club", "coach": "t1", "day": 4, "start": "18:30", "duration": 75, "capacity": 16, "intensity": "High" },
+    { "id": "c13", "title": "Dawn Forge", "coach": "t2", "day": 5, "start": "06:00", "duration": 45, "capacity": 20, "intensity": "High" },
+    { "id": "c14", "title": "Friday Max Out", "coach": "t1", "day": 5, "start": "17:30", "duration": 90, "capacity": 16, "intensity": "High" },
+    { "id": "c15", "title": "Weekend Warriors", "coach": "t2", "day": 6, "start": "09:00", "duration": 60, "capacity": 24, "intensity": "High" },
+    { "id": "c16", "title": "Olympic Hour", "coach": "t3", "day": 6, "start": "11:00", "duration": 60, "capacity": 12, "intensity": "Medium" },
+    { "id": "c17", "title": "Recovery Sunday", "coach": "t4", "day": 0, "start": "10:00", "duration": 60, "capacity": 18, "intensity": "Low" },
+    { "id": "c18", "title": "Open Platform", "coach": "t3", "day": 0, "start": "13:00", "duration": 90, "capacity": 12, "intensity": "Medium" }
+  ],
+  "leaderboard": [
+    { "name": "Ava R.", "lift": "Deadlift", "score": 175, "at": "2026-12-01T10:00:00Z" },
+    { "name": "Marcus T.", "lift": "Deadlift", "score": 260, "at": "2026-12-01T10:00:00Z" },
+    { "name": "Priya S.", "lift": "Back Squat", "score": 140, "at": "2026-12-01T10:00:00Z" },
+    { "name": "Kenji W.", "lift": "Back Squat", "score": 210, "at": "2026-12-01T10:00:00Z" },
+    { "name": "Imani B.", "lift": "Bench Press", "score": 95, "at": "2026-12-01T10:00:00Z" },
+    { "name": "Diego M.", "lift": "Bench Press", "score": 150, "at": "2026-12-01T10:00:00Z" },
+    { "name": "Noor K.", "lift": "Clean & Jerk", "score": 85, "at": "2026-12-01T10:00:00Z" },
+    { "name": "Theo L.", "lift": "Clean & Jerk", "score": 130, "at": "2026-12-01T10:00:00Z" }
+  ],
+  "announcements": [
+    { "id": "a1", "text": "New competition platforms are installed in the Rig Bay. Come try them.", "at": "2026-12-15T09:00:00Z" }
+  ],
+  "bookings": [],
+  "leads": []
+}

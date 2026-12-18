@@ -1,0 +1,1122 @@
+{
+  "generatedAt": "2026-12-18T05:52:27.425Z",
+  "inventory": [
+    {
+      "file": "it-cable.jpg",
+      "type": "image",
+      "width": 1536,
+      "height": 2048,
+      "duration": 0.04,
+      "sizeKB": 443
+    },
+    {
+      "file": "it-cross-trainer.jpg",
+      "type": "image",
+      "width": 800,
+      "height": 1067,
+      "duration": 0.04,
+      "sizeKB": 169
+    },
+    {
+      "file": "it-dumbbells-red.jpg",
+      "type": "image",
+      "width": 720,
+      "height": 1280,
+      "duration": 0.04,
+      "sizeKB": 115
+    },
+    {
+      "file": "it-floor-hex-dark.jpg",
+      "type": "image",
+      "width": 800,
+      "height": 1067,
+      "duration": 0.04,
+      "sizeKB": 129
+    },
+    {
+      "file": "it-floor-hex.jpg",
+      "type": "image",
+      "width": 800,
+      "height": 600,
+      "duration": 0.04,
+      "sizeKB": 121
+    },
+    {
+      "file": "it-floor-main.jpg",
+      "type": "image",
+      "width": 2048,
+      "height": 1536,
+      "duration": 0.04,
+      "sizeKB": 889
+    },
+    {
+      "file": "it-floor-people.jpg",
+      "type": "image",
+      "width": 1600,
+      "height": 1200,
+      "duration": 0.04,
+      "sizeKB": 641
+    },
+    {
+      "file": "it-floor-red.webp",
+      "type": "image",
+      "width": 800,
+      "height": 600,
+      "duration": null,
+      "sizeKB": 135
+    },
+    {
+      "file": "it-group-stretch.jpg",
+      "type": "image",
+      "width": 1600,
+      "height": 1200,
+      "duration": 0.04,
+      "sizeKB": 346
+    },
+    {
+      "file": "it-gta-poster.jpg",
+      "type": "image",
+      "width": 1440,
+      "height": 1799,
+      "duration": null,
+      "sizeKB": 182
+    },
+    {
+      "file": "it-logo-wall.jpg",
+      "type": "image",
+      "width": 640,
+      "height": 1344,
+      "duration": 0.04,
+      "sizeKB": 246
+    },
+    {
+      "file": "it-logo-white.jpg",
+      "type": "image",
+      "width": 512,
+      "height": 512,
+      "duration": 0.04,
+      "sizeKB": 24
+    },
+    {
+      "file": "it-member-curls.jpg",
+      "type": "image",
+      "width": 1536,
+      "height": 2048,
+      "duration": 0.04,
+      "sizeKB": 776
+    },
+    {
+      "file": "it-plates.jpg",
+      "type": "image",
+      "width": 800,
+      "height": 1067,
+      "duration": 0.04,
+      "sizeKB": 151
+    },
+    {
+      "file": "it-racks-red.jpg",
+      "type": "image",
+      "width": 2048,
+      "height": 1536,
+      "duration": 0.04,
+      "sizeKB": 832
+    },
+    {
+      "file": "it-spin-bikes.jpg",
+      "type": "image",
+      "width": 1536,
+      "height": 2048,
+      "duration": 0.04,
+      "sizeKB": 786
+    },
+    {
+      "file": "it-studio-dark.jpg",
+      "type": "image",
+      "width": 1536,
+      "height": 2048,
+      "duration": 0.04,
+      "sizeKB": 609
+    },
+    {
+      "file": "it-studio-event.jpg",
+      "type": "image",
+      "width": 2048,
+      "height": 1536,
+      "duration": 0.04,
+      "sizeKB": 789
+    },
+    {
+      "file": "it-studio-mirrors.jpg",
+      "type": "image",
+      "width": 2048,
+      "height": 1536,
+      "duration": 0.04,
+      "sizeKB": 747
+    },
+    {
+      "file": "it-treadmills-window.jpg",
+      "type": "image",
+      "width": 1200,
+      "height": 1600,
+      "duration": 0.04,
+      "sizeKB": 309
+    },
+    {
+      "file": "it-turf-bag-2.jpg",
+      "type": "image",
+      "width": 800,
+      "height": 1067,
+      "duration": 0.04,
+      "sizeKB": 276
+    },
+    {
+      "file": "it-turf-bag.jpg",
+      "type": "image",
+      "width": 2048,
+      "height": 1536,
+      "duration": 0.04,
+      "sizeKB": 884
+    },
+    {
+      "file": "it-turf-zone.jpg",
+      "type": "image",
+      "width": 800,
+      "height": 600,
+      "duration": 0.04,
+      "sizeKB": 196
+    },
+    {
+      "file": "it-wings-mural.jpg",
+      "type": "image",
+      "width": 800,
+      "height": 600,
+      "duration": 0.04,
+      "sizeKB": 101
+    },
+    {
+      "file": "st-founding-1.jpg",
+      "type": "image",
+      "width": 1122,
+      "height": 1402,
+      "duration": 0.04,
+      "sizeKB": 291
+    },
+    {
+      "file": "st-founding-2.jpg",
+      "type": "image",
+      "width": 1122,
+      "height": 1402,
+      "duration": 0.04,
+      "sizeKB": 304
+    },
+    {
+      "file": "st-presale-tent.jpg",
+      "type": "image",
+      "width": 1536,
+      "height": 2048,
+      "duration": 0.04,
+      "sizeKB": 600
+    },
+    {
+      "file": "st-tower-portrait.jpg",
+      "type": "image",
+      "width": 1536,
+      "height": 2048,
+      "duration": 0.04,
+      "sizeKB": 495
+    },
+    {
+      "file": "st-tower-wide.jpg",
+      "type": "image",
+      "width": 1536,
+      "height": 2048,
+      "duration": 0.04,
+      "sizeKB": 829
+    },
+    {
+      "file": "v-aa-raha-hai.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 13.04,
+      "sizeKB": 3094
+    },
+    {
+      "file": "v-akshay-back.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 27.05,
+      "sizeKB": 11971
+    },
+    {
+      "file": "v-akshay-chest.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 27.05,
+      "sizeKB": 11934
+    },
+    {
+      "file": "v-akshay-legs.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 23.13,
+      "sizeKB": 9434
+    },
+    {
+      "file": "v-akshay-motivation.mp4",
+      "type": "video",
+      "width": 720,
+      "height": 1280,
+      "duration": 21.48,
+      "sizeKB": 5527
+    },
+    {
+      "file": "v-akshay-types.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 32.33,
+      "sizeKB": 10135
+    },
+    {
+      "file": "v-construction.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 7.52,
+      "sizeKB": 1508
+    },
+    {
+      "file": "v-crest.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 9.42,
+      "sizeKB": 2066
+    },
+    {
+      "file": "v-dhami.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 21.92,
+      "sizeKB": 3639
+    },
+    {
+      "file": "v-presale-host.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 60.58,
+      "sizeKB": 8599
+    },
+    {
+      "file": "v-presale-live.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 12.33,
+      "sizeKB": 1321
+    },
+    {
+      "file": "v-rahul-chest.mp4",
+      "type": "video",
+      "width": 720,
+      "height": 1280,
+      "duration": 42.58,
+      "sizeKB": 6578
+    },
+    {
+      "file": "v-rahul-legs.mp4",
+      "type": "video",
+      "width": 720,
+      "height": 1280,
+      "duration": 63.7,
+      "sizeKB": 11856
+    },
+    {
+      "file": "v-rahul-wall.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 28.74,
+      "sizeKB": 3831
+    },
+    {
+      "file": "v-tower.mp4",
+      "type": "video",
+      "width": 1080,
+      "height": 1920,
+      "duration": 10.96,
+      "sizeKB": 1768
+    },
+    {
+      "file": "v-walkthrough.mp4",
+      "type": "video",
+      "width": 360,
+      "height": 640,
+      "duration": 26.31,
+      "sizeKB": 2646
+    }
+  ],
+  "videos": {
+    "pillar-squat": {
+      "id": "pillar-squat",
+      "label": "Barbell back squat on the Dalanwala floor",
+      "width": 432,
+      "height": 768,
+      "duration": 7,
+      "mp4": "/media/video/pillar-squat.mp4",
+      "webm": "/media/video/pillar-squat.webm",
+      "poster": "/media/video/pillar-squat.jpg",
+      "posterAvif": "/media/video/pillar-squat.avif",
+      "placeholder": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAQBgCdASoUACQAPu1wrlGppqQiqrgIATAdiUAYmwRs/45kRM+nLAaugTr0d1cvR1iwu0HKuCFyjrAA/LSq6cfTsftCCtmmWxKUvEh9bzhaiPZ6cal0K4GvQBgEzOx7f8YaOqLMlYU9PBgenIh2QEfDA7gujL9T9Ew4bK1R4aJCxXhcHO4yxgwQZM2HsVmMV07Wu2cKtcAvzPM6ycugEDSs6pEucBQ0TPPl/kkkFCmQHyzsAAA=",
+      "sizeKB": {
+        "mp4": 699,
+        "webm": 903
+      }
+    },
+    "pillar-press": {
+      "id": "pillar-press",
+      "label": "Flat dumbbell press under the hexagon lights",
+      "width": 432,
+      "height": 768,
+      "duration": 7.2,
+      "mp4": "/media/video/pillar-press.mp4",
+      "webm": "/media/video/pillar-press.webm",
+      "poster": "/media/video/pillar-press.jpg",
+      "posterAvif": "/media/video/pillar-press.avif",
+      "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBgCdASoUACQAPuVapE2pJKMiNVgMASAciWUAxQvpAaFj2hRJxw4pc5v9pMHBDezU4K4tNtoSuDgAAPORWbwjX3UndGksbAxbWhAkCLXeVvAqAqhvPKA9t8fOTrQY7PDmSXU3q++fs3shgAQ52iUalRTwwnYIgXjugdaC00VuhYfMbufPe25QJdgwBUULrWAAAA==",
+      "sizeKB": {
+        "mp4": 414,
+        "webm": 511
+      }
+    },
+    "pillar-wall": {
+      "id": "pillar-wall",
+      "label": "Leg raises at the INVINCIBLE mural wall",
+      "width": 432,
+      "height": 768,
+      "duration": 7,
+      "mp4": "/media/video/pillar-wall.mp4",
+      "webm": "/media/video/pillar-wall.webm",
+      "poster": "/media/video/pillar-wall.jpg",
+      "posterAvif": "/media/video/pillar-wall.avif",
+      "placeholder": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBQCdASoUACQAPuleqE2pJSQiNVgIASAdCWUAyUwWeISGjYZIyzWv7agu0i2WCsZslyaYAP3ildDLDc8Gmypeul8wWwn4MwHSpGxpYYBHuiUaYd0uknPAP4aIrL81MEINLJTTiB0F1y5YpzQTbQwa3kCeYMabYyI+8o+0ExAaz7BEJDRV4CU5kkAAAA==",
+      "sizeKB": {
+        "mp4": 188,
+        "webm": 286
+      }
+    },
+    "crest": {
+      "id": "crest",
+      "label": "The Iron Temple shield crest animation",
+      "width": 640,
+      "height": 640,
+      "duration": 4.8,
+      "mp4": "/media/video/crest.mp4",
+      "webm": "/media/video/crest.webm",
+      "poster": "/media/video/crest.jpg",
+      "posterAvif": "/media/video/crest.avif",
+      "placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBgCdASoUABQAPu1kqE2ppaOiMBgMATAdiUAYy1wGCAfoB7/92AAMDXuM/SmNpQprT3lfpSxUMxzYAP7bdI7jaGEYPvv+kyKmEZw9lKDRfo7GQDDD+w/XZS2hfk2ew/XZTfVTjq20habZUPiAX8EXslK9CunDHKk+UFjzeIwUkWhUQsB4AAAA",
+      "sizeKB": {
+        "mp4": 467,
+        "webm": 594
+      }
+    },
+    "zone-strength": {
+      "id": "zone-strength",
+      "label": "Barbell work under the hexagon lights",
+      "width": 360,
+      "height": 640,
+      "duration": 9,
+      "mp4": "/media/video/zone-strength.mp4",
+      "webm": "/media/video/zone-strength.webm",
+      "poster": "/media/video/zone-strength.jpg",
+      "posterAvif": "/media/video/zone-strength.avif",
+      "placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBgCdASoUACQAPu1irU8ppSQiMBVaqTAdiWcAygAHb150u38njHBi/wNfTD4aE2pH5fMOV+l9lTIAAOJEV1mUMTevFm9Yp9FvLpE9X/+QoVFtZ5sEPcG+gTIczO4P9/NdLqdQFptoFgLbIqhWRnfmPPc+SSRhA3OyKOfmg5dr8Ot4OYLwEYgA",
+      "sizeKB": {
+        "mp4": 307,
+        "webm": 401
+      }
+    },
+    "zone-free": {
+      "id": "zone-free",
+      "label": "Incline dumbbell press",
+      "width": 360,
+      "height": 640,
+      "duration": 7.5,
+      "mp4": "/media/video/zone-free.mp4",
+      "webm": "/media/video/zone-free.webm",
+      "poster": "/media/video/zone-free.jpg",
+      "posterAvif": "/media/video/zone-free.avif",
+      "placeholder": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBgCdASoUACQAPulaqE2pJKQjMBqtUSAdCWcAwoASM6gYwu6Bim9Zp/uFBLFctz02k6lqef+kuPt1QAD9d/IZyRvoxOlV/pAD7Jv+BCAC7Q2D/pfNL8rD/6Jd8sPv3ASrj5gHQgD/hQ6Zpty7iz1+/PrzcobbJO2U/pAQn8CKT3/VbNlyGUeoEY4G6uQAAAA=",
+      "sizeKB": {
+        "mp4": 408,
+        "webm": 560
+      }
+    },
+    "zone-cable": {
+      "id": "zone-cable",
+      "label": "Cable crossover station",
+      "width": 360,
+      "height": 640,
+      "duration": 8.5,
+      "mp4": "/media/video/zone-cable.mp4",
+      "webm": "/media/video/zone-cable.webm",
+      "poster": "/media/video/zone-cable.jpg",
+      "posterAvif": "/media/video/zone-cable.avif",
+      "placeholder": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABwBgCdASoUACQAPu1mpk+ppaMiKqwBMB2JZwDMWBQ2v7jxt/bCMq/JvVEEPh+Bb8V4yo5QMrmbIMqfcQAA/uxaPKi/Jf4nRoZaeAADMdIZx7ymQewdd+Ub3j1os/g+TMPlX5HRgp9rVO6+K1PQUsiixLujZq8aEzHtjMAE15S36+yqp6Vt7Dgt3dPt6kynMa5chNl0xduAwgwXOtrhyR9eOtQkpjc4zMNxLXQA",
+      "sizeKB": {
+        "mp4": 402,
+        "webm": 512
+      }
+    },
+    "zone-machines": {
+      "id": "zone-machines",
+      "label": "Leg press and plate-loaded machines",
+      "width": 360,
+      "height": 640,
+      "duration": 8,
+      "mp4": "/media/video/zone-machines.mp4",
+      "webm": "/media/video/zone-machines.webm",
+      "poster": "/media/video/zone-machines.jpg",
+      "posterAvif": "/media/video/zone-machines.avif",
+      "placeholder": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBQCdASoUACQAPu1iqk6ppSOiNVQIATAdiWUAxnwHAGJ8nxiNDcMZ7Qu/eaJdndiOAADOF8EXjcP8xc5/FZ46How+NeAMpT188wn2QmYs0luGL+gyadfSmynURDX8gj/IupUx3je52EY7uxjQxlH2lTufw+BO6Wjw75I0HJhiO6LAuAzKkPoCvQFOpl+/V3JZKF9+R6NYDXwAAAA=",
+      "sizeKB": {
+        "mp4": 307,
+        "webm": 474
+      }
+    },
+    "zone-functional": {
+      "id": "zone-functional",
+      "label": "Machine press and plate work",
+      "width": 360,
+      "height": 640,
+      "duration": 7,
+      "mp4": "/media/video/zone-functional.mp4",
+      "webm": "/media/video/zone-functional.webm",
+      "poster": "/media/video/zone-functional.jpg",
+      "posterAvif": "/media/video/zone-functional.avif",
+      "placeholder": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwBQCdASoUACQAPu1irE2ppaSiMBqqqTAdiWkAyFwSDh3sssre660HKUlZ6y2JaN54qQvoS2OLgADw1rL6qhBluqKJEzKdM+k1DO1VyaTVT7FNNGecjDox62K2rDc9HT0MBNWkAgvME5+s9ncYypstSt4VviGYAAAAAA==",
+      "sizeKB": {
+        "mp4": 148,
+        "webm": 211
+      }
+    },
+    "st-tower": {
+      "id": "st-tower",
+      "label": "IB Tower and the building render (Sahastradhara Road)",
+      "width": 360,
+      "height": 640,
+      "duration": 8,
+      "mp4": "/media/video/st-tower.mp4",
+      "webm": "/media/video/st-tower.webm",
+      "poster": "/media/video/st-tower.jpg",
+      "posterAvif": "/media/video/st-tower.avif",
+      "placeholder": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADwBQCdASoUACQAPu10rFIppyQiqrgIATAdiWMAwQ/aw2sTq+13rXz0GB4AWcTNzXPEvShNUxNFAAD+UWIQXenKKYEz95xfUfi+YTwiuqMGO+ZTEZM4fVMhDjXsVOH+/Wdr4dgk/9Uh7k8tcbL1lQadPIbt3Mood7JAIawEzw4DEW2pmlId6JhXtmhAKFSKPD/mHffPfWKgAA==",
+      "sizeKB": {
+        "mp4": 265,
+        "webm": 347
+      }
+    },
+    "st-build": {
+      "id": "st-build",
+      "label": "Construction: coming soon",
+      "width": 360,
+      "height": 640,
+      "duration": 6.53,
+      "mp4": "/media/video/st-build.mp4",
+      "webm": "/media/video/st-build.webm",
+      "poster": "/media/video/st-build.jpg",
+      "posterAvif": "/media/video/st-build.avif",
+      "placeholder": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQBQCdASoUACQAPu1crU2ppKSiMBqqqTAdiWcAx+QWWqYyJ9oPz7cFH9LVWoJZfMhSJYAA/ryEfo7qRWa87N6QgzALsP5LC6UQlgq0VZADQ5E0knz/qERTg8VtseJfJgrsaSLmkfr97ND8gAA=",
+      "sizeKB": {
+        "mp4": 407,
+        "webm": 429
+      }
+    },
+    "st-aaraha": {
+      "id": "st-aaraha",
+      "label": "Gym aa raha hai: setting up the new floor",
+      "width": 360,
+      "height": 640,
+      "duration": 7.5,
+      "mp4": "/media/video/st-aaraha.mp4",
+      "webm": "/media/video/st-aaraha.webm",
+      "poster": "/media/video/st-aaraha.jpg",
+      "posterAvif": "/media/video/st-aaraha.avif",
+      "placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABwBgCdASoUACQAPuVYp02pJKOiNVgMASAciWkAxkAUPx1NkckO1vV0R1CNa1xWEBhxIC9p8j46vWWt5cAA/uGkeiuqXsDjMVbe+AzdSeO0VGcSuOl77iwcyCN5J2IzrTU1U2ReLPr4K0hBvrQx6DupTChDoXPrxLWW/4kut8qQtR35vZaJcAAA",
+      "sizeKB": {
+        "mp4": 461,
+        "webm": 599
+      }
+    },
+    "st-presale": {
+      "id": "st-presale",
+      "label": "PRE-SALE LIVE NOW crest",
+      "width": 360,
+      "height": 640,
+      "duration": 4.83,
+      "mp4": "/media/video/st-presale.mp4",
+      "webm": "/media/video/st-presale.webm",
+      "poster": "/media/video/st-presale.jpg",
+      "posterAvif": "/media/video/st-presale.avif",
+      "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBQCdASoUACQAPu1qqlAppiOiqqoBMB2JZwDAKBQ232oE92vEQyr6g1cmuAs/8QxAAOF+ZDPiLuhMFrAbolcykj5MMEKppDEJqWipoXi3YIA8V977cX4ixgFBCynW6eKYBX248qMVUAAA",
+      "sizeKB": {
+        "mp4": 209,
+        "webm": 260
+      }
+    },
+    "st-tent": {
+      "id": "st-tent",
+      "label": "The Iron Temple pre-sale tent",
+      "width": 360,
+      "height": 640,
+      "duration": 6,
+      "mp4": "/media/video/st-tent.mp4",
+      "webm": "/media/video/st-tent.webm",
+      "poster": "/media/video/st-tent.jpg",
+      "posterAvif": "/media/video/st-tent.avif",
+      "placeholder": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADwBQCdASoUACQAPuFWpU2opCOiOrZoARAcCWUAv+wWWs9ttoZc3d+F3bWSkydXxQ+cx2ZWrETyIAD+eQoeT0aKeKJSqNmhcT73hlKetioLkaYGesYKpvwn30Q/0FiI7MEib7edG2s1yS5/iXiM9nc5M8uQtlgcCY4VpRjKvMLLXAVJSYQaRQC1bEuDy+pouzIXdi+yz9FKBAAA",
+      "sizeKB": {
+        "mp4": 342,
+        "webm": 393
+      }
+    },
+    "reel-back": {
+      "id": "reel-back",
+      "label": "Back day + abs (trainer reel)",
+      "width": 360,
+      "height": 640,
+      "duration": 11,
+      "mp4": "/media/video/reel-back.mp4",
+      "webm": "/media/video/reel-back.webm",
+      "poster": "/media/video/reel-back.jpg",
+      "posterAvif": "/media/video/reel-back.avif",
+      "placeholder": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBQCdASoUACQAPuVWpU2pJCOiNVv4ASAciWUAygAd9mV/Cy3YK4CtjXbdFJ8on/UAAN5JTtBI0Ydpq5s9/098JfnfqrxFC4HLaXuXtBBGePyc4EeDLc7ebdDHdQKLlxA+h3n4xRMVdUcKKMRmwmoYfXkHdonFbtbxdFln80T4u8TANnXAAA==",
+      "sizeKB": {
+        "mp4": 817,
+        "webm": 1263
+      }
+    },
+    "reel-chest": {
+      "id": "reel-chest",
+      "label": "Chest + triceps (trainer reel)",
+      "width": 360,
+      "height": 640,
+      "duration": 11,
+      "mp4": "/media/video/reel-chest.mp4",
+      "webm": "/media/video/reel-chest.webm",
+      "poster": "/media/video/reel-chest.jpg",
+      "posterAvif": "/media/video/reel-chest.avif",
+      "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBQCdASoUACQAPu1irE2ppaSiKqwBMB2JZQC/sBZemDWINlzXEXl1GUiiNgoQO9EqNnCoAP3jh7gbNbqlPcVDsnuQUzwoJvMicdEBmntfw/lZ5WYnIH2/jcAkV28nNbu+Ooq61QzIXm5f/HdmiEsL01aWziUX6fNHjrOIpoJg0xGgk411KY3uCAA=",
+      "sizeKB": {
+        "mp4": 562,
+        "webm": 949
+      }
+    },
+    "reel-legs": {
+      "id": "reel-legs",
+      "label": "Leg day: don't skip it (trainer reel)",
+      "width": 360,
+      "height": 640,
+      "duration": 11,
+      "mp4": "/media/video/reel-legs.mp4",
+      "webm": "/media/video/reel-legs.webm",
+      "poster": "/media/video/reel-legs.jpg",
+      "posterAvif": "/media/video/reel-legs.avif",
+      "placeholder": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwBQCdASoUACQAPtlao02oJSMiOrZoAQAbCWcAzygWXiH7TdcpoBM5mN53j7FeRPxuTVMR6vZykAD+7LKsu9wasV5XB0kbOC3WdRmAQMDwyVFLxzk8RBROjmjJBcpNLePn8Cv68+aa/T4224Pad05UqhTfzBAkP1pcSAVlTbUum4A9/4F/nxI0z3UkAAAA",
+      "sizeKB": {
+        "mp4": 588,
+        "webm": 927
+      }
+    },
+    "reel-types": {
+      "id": "reel-types",
+      "label": "3 types of people in the gym (trainer reel)",
+      "width": 360,
+      "height": 640,
+      "duration": 11,
+      "mp4": "/media/video/reel-types.mp4",
+      "webm": "/media/video/reel-types.webm",
+      "poster": "/media/video/reel-types.jpg",
+      "posterAvif": "/media/video/reel-types.avif",
+      "placeholder": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADQBQCdASoUACQAPuFYqk2opSQiMBqtURAcCWcAxvQWYrb1m7j44fFriXsrywdCJhL/hd34jM4AAP7wyx99q2yojztFyVZmemV1oHBOLM/EX0+Iy9Yam+95WyYNODCkXBeR7Z727uUUWhikGrQYPg3Tcf66sgixKnwruSrSMDOz0dM+hctOzSHwWApivOkOOAA=",
+      "sizeKB": {
+        "mp4": 626,
+        "webm": 964
+      }
+    },
+    "reel-mot": {
+      "id": "reel-mot",
+      "label": "Khud se jeetne wala insaan (trainer reel)",
+      "width": 360,
+      "height": 640,
+      "duration": 11,
+      "mp4": "/media/video/reel-mot.mp4",
+      "webm": "/media/video/reel-mot.webm",
+      "poster": "/media/video/reel-mot.jpg",
+      "posterAvif": "/media/video/reel-mot.avif",
+      "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACQBQCdASoUACQAPu1oqE8ppiOiKqwBMB2JZQDEYBJBe9VhZpzM2yk6iC+NlYKFSli/hWsYAAD+tCflbh92Xhls9M6pNTw0JDJrGk2Js14kuIOF29RgX75PMgu/wEXJaR6QGjU7d6NJ8hZjhQ+veU6uZIfs+fSjIn1Yv7XFy70EP0Yjd4DaDtd1Hjzx/aCJPAAAAA==",
+      "sizeKB": {
+        "mp4": 804,
+        "webm": 1285
+      }
+    },
+    "reel-dhami": {
+      "id": "reel-dhami",
+      "label": "Member training on the machines",
+      "width": 360,
+      "height": 640,
+      "duration": 10,
+      "mp4": "/media/video/reel-dhami.mp4",
+      "webm": "/media/video/reel-dhami.webm",
+      "poster": "/media/video/reel-dhami.jpg",
+      "posterAvif": "/media/video/reel-dhami.avif",
+      "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBQCdASoUACQAPu1eq02ppKQiMBqqqTAdiWQAyRAWYQ9/LjJ2EPRI92S9MwkI4X1NKEZtjtBQAP70JN7lonZetzbwhtK8Q1gThEaSdv38wcXAxMolke5K7w7PA/s2TiDtZLpD+G+1cwvXS3EmNLci+esWlJuEH6ywKJSuAGormKy8mld8i7ilArLAsCLEnjhB669qPO8y/GEYTIOeYW1QHAqxmziMEAA=",
+      "sizeKB": {
+        "mp4": 508,
+        "webm": 690
+      }
+    },
+    "walkthrough": {
+      "id": "walkthrough",
+      "label": "Member walkthrough of the Dalanwala gym (Google Maps)",
+      "width": 360,
+      "height": 640,
+      "duration": 26.03,
+      "mp4": "/media/video/walkthrough.mp4",
+      "webm": "/media/video/walkthrough.webm",
+      "poster": "/media/video/walkthrough.jpg",
+      "posterAvif": "/media/video/walkthrough.avif",
+      "placeholder": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBgCdASoUACQAPuViqk2pJaQiKq35IByJYwDJTBBnEhmpokcJUCgidq8BSkbJlW1YwcGa/JrIIowA/oHVGKcvWni9xZ3XU39GfW4doJUTMe/I3PGblHgtSxGATCVWYntzOg+EKn7Rx004WZaiaRQ/SpnNL7iVo2y+EtY0NBYS0qzNDulvV5Z6g+HeYLYh3oM8P4P1k4KwjFAAAAA=",
+      "sizeKB": {
+        "mp4": 2143,
+        "webm": 2326
+      }
+    }
+  },
+  "images": {
+    "floor-main": {
+      "id": "floor-main",
+      "label": "The Dalanwala strength floor: benches, racks and the tricolour",
+      "width": 2048,
+      "height": 1536,
+      "widths": [
+        480,
+        800,
+        1280,
+        1920,
+        2048
+      ],
+      "base": "/media/img/floor-main",
+      "placeholder": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADwBQCdASoUABAAPu1iqU2ppaOiMAgBMB2JbACdMoRwHvV/QDDHf8B7f93Jf1UDL7fu94tmkFUsAAD8b/59NttQT9K0moTxvZXwxNyGLS4fzp15H5KoV2K9FM8OodyYqb7ga1FNUQqJyWOoP7jYwW/scjTacCpTU2KUQxKrMZjMaKxhpxc2bVlQRKk4O7OPKQWdmOAA",
+      "source": "it-floor-main.jpg"
+    },
+    "floor-people": {
+      "id": "floor-people",
+      "label": "Members training at the cable and rack stations",
+      "width": 1600,
+      "height": 1200,
+      "widths": [
+        480,
+        800,
+        1280,
+        1600
+      ],
+      "base": "/media/img/floor-people",
+      "placeholder": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACQBQCdASoUABAAPu1kqU4ppaOiMAgBMB2JbACdHYCNZ4I7/gPb/u5L+qgYINBjnmjE+z6mIADidhcTy7+ARfocwTD5YboDRKNHlAKbhaLQPkmBn7yD03zlXVRXaPPVRWTV4vjhc3MO2N46Y03595hQXxs6jjpWc/PF9lnX9f9LXwEJ7El3sL167vTh0AAA",
+      "source": "it-floor-people.jpg"
+    },
+    "floor-red": {
+      "id": "floor-red",
+      "label": "Red-lit rack row with a full dumbbell line",
+      "width": 800,
+      "height": 600,
+      "widths": [
+        480,
+        800
+      ],
+      "base": "/media/img/floor-red",
+      "placeholder": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADwBQCdASoUABAAPu1iqU2ppaOiMAgBMB2JbACdMoKBf+juGNf47+Z+//dwH9uAaQIV+qG0oww8AAD9mXfHHHyTSV4aUlgT8f0boJa3H5c6AX/18dJF6WPJaBOS5/HTVN3CJ2aMx3BLvBf0oWQNMmM9rum/Zf0yorlhmflY+NPtAVo8NCj2fZu91g9ytodOuNRASoGS/XSAAA==",
+      "source": "it-floor-red.webp"
+    },
+    "floor-hex": {
+      "id": "floor-hex",
+      "label": "Hexagon light ceiling over the training floor",
+      "width": 800,
+      "height": 600,
+      "widths": [
+        480,
+        800
+      ],
+      "base": "/media/img/floor-hex",
+      "placeholder": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwBQCdASoUABAAPu1iqU2ppaQiMAgBMB2JbACxCYCNZ/oBhmf+A9v+7kv6qBXDv8R8hsvNjuXIAAD+z2QPc5ObB4MV63NMTwPfw4q/Euf8dGiOK4HeoW1CtQKxq3nMDTfazNRXaJ7qKyavl6ULm5hhi/nvaliUEneqyT6gIhrgJ/9E1Ge1/akXONSnmz306noK4RgAAAA=",
+      "source": "it-floor-hex.jpg"
+    },
+    "floor-hex-dark": {
+      "id": "floor-hex-dark",
+      "label": "The floor at night under the hexagon lights",
+      "width": 800,
+      "height": 1066,
+      "widths": [
+        480,
+        800
+      ],
+      "base": "/media/img/floor-hex-dark",
+      "placeholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwBACdASoUABoAPuVepk2pJSOiN/VYASAciWcAACVKTqbqxaniP9GNT1y70Nqm8gAA4k9+uWTXurv9Spnj0ETRl7ikSA3QC75jrVnXr155S9shLCwAi1uGaj+sd+ChG1QAAA==",
+      "source": "it-floor-hex-dark.jpg"
+    },
+    "racks-red": {
+      "id": "racks-red",
+      "label": "Power racks and plate-loaded machines in red and black",
+      "width": 2048,
+      "height": 1536,
+      "widths": [
+        480,
+        800,
+        1280,
+        1920,
+        2048
+      ],
+      "base": "/media/img/racks-red",
+      "placeholder": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADwBQCdASoUABAAPu1iqU2ppaQiMAgBMB2JbACdMoRwIs1rq/4DCM/8B7f93QAQzX13P9JtBFIWwAD+yN1QqKRTjHKMDc6ucLr1WiV+EefIbOqHLgObYINcDWLVkecm9GGdW7k38B06osbOpUU4uN6UL+GI1J+ODs31+ZbTeELVlJQYSSM7m36wnJX/Cclfm4dHpqNtMwKXE9pmBS10AAAA",
+      "source": "it-racks-red.jpg"
+    },
+    "turf-bag": {
+      "id": "turf-bag",
+      "label": "Turf lane with the INVINCIBLE heavy bag and mural",
+      "width": 2048,
+      "height": 1536,
+      "widths": [
+        480,
+        800,
+        1280,
+        1920,
+        2048
+      ],
+      "base": "/media/img/turf-bag",
+      "placeholder": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADwBQCdASoUABAAPu1iqk2ppaQiMAgBMB2JbACxCYCNZ/oBhmf+A9v+7kv6qA5Q3CW8wRwCmSLocADc+53f6BP83ZVst7pVB9b9VNvaq+MjHSy/N8WYrJsaYfVjGm+1maiu0S5a89relC5uYdsb9jkaahkWouCX61fx+QcLxm67n/v/jIWv9E1Gerl574LYmxEcvyAA",
+      "source": "it-turf-bag.jpg"
+    },
+    "turf-bag-2": {
+      "id": "turf-bag-2",
+      "label": "Battle ropes, slam balls and the heavy bag on the turf",
+      "width": 800,
+      "height": 1066,
+      "widths": [
+        480,
+        800
+      ],
+      "base": "/media/img/turf-bag-2",
+      "placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwBACdASoUABoAPu1irVAppSQisBgIATAdiUAYZoYC+f+68fykdJeuvacGl446FwAA/tA6HM4qsnm9bxYVbsTOelK93GzLTqhijy8fgWs4VJi2L7cGSOw6emMdPwgugxPpwPQq2WS+tCz/E1+hRiAKu2oja2eHDHPm7DxGiWb6N6j1rg9CAAAA",
+      "source": "it-turf-bag-2.jpg"
+    },
+    "turf-zone": {
+      "id": "turf-zone",
+      "label": "Functional turf zone with superhero murals",
+      "width": 800,
+      "height": 600,
+      "widths": [
+        480,
+        800
+      ],
+      "base": "/media/img/turf-zone",
+      "placeholder": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACQBQCdASoUABAAPu1iqU2ppaQiMAgBMB2JbACdMoLUDqq4I7+lfv/3cV/VQJzCuFC2C8Qm2AD8xqBYZu0kyc39DeUlx30nJB/3U514qT5oDn26aoKvJFYYeDRpOUap3I0PQJizPByZ8pn3sSju64+pP/357sprlfDfexo9QlPCPxyLsG9q1mz4fD89t8x9+mQ5AdfEcLwV4O7nyOCu9wAA",
+      "source": "it-turf-zone.jpg"
+    },
+    "studio-mirrors": {
+      "id": "studio-mirrors",
+      "label": "Wood-floored group studio with a mirror wall",
+      "width": 2048,
+      "height": 1536,
+      "widths": [
+        480,
+        800,
+        1280,
+        1920,
+        2048
+      ],
+      "base": "/media/img/studio-mirrors",
+      "placeholder": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABwBQCdASoUABAAPu1kqU4ppaOiMAgBMB2JbACdGuvwS//HfzP3/7uS/qoE6eLTzoBFduAAAP54REWnJAUmn3L6O475hnBAVP+VLdhxw2cNKu1Xm1R6ULm5h6hPqxjTfzvfdjKYOGsb5PqjD+mlDIJpryZ1b8ABKPezFVlLEXvrygHdd6/J+Kr59OtqN7iwrQ52OD20QMnUB+gA",
+      "source": "it-studio-mirrors.jpg"
+    },
+    "studio-dark": {
+      "id": "studio-dark",
+      "label": "The studio under hexagon lights",
+      "width": 1536,
+      "height": 2048,
+      "widths": [
+        480,
+        800,
+        1280,
+        1536
+      ],
+      "base": "/media/img/studio-dark",
+      "placeholder": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwBACdASoUABoAPu1urlIppiQiqAgBMB2JZwC/OA8kkwZJpfeivDtYLqZ695J7/AAA/tHrLdIK9w9eR7nLU3msCn5kV6N4ii+AUJIO1Ci4n1dyZjGh4Qxx/7ALIA2KZQNqXSyRHd3Nx2J9B8W5KIuQhkR7iEoAAAA=",
+      "source": "it-studio-dark.jpg"
+    },
+    "studio-event": {
+      "id": "studio-event",
+      "label": "The studio dressed for a celebration",
+      "width": 2048,
+      "height": 1536,
+      "widths": [
+        480,
+        800,
+        1280,
+        1920,
+        2048
+      ],
+      "base": "/media/img/studio-event",
+      "placeholder": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABQBgCdASoUABAAPu1kqU2ppaOiMAgBMB2JbACdMoMYPYEbcwS//Hf2b3/7uK/qoFx979s8pPu1vuCZgADJSCW1E4PQawgavOBObXL2R8jlnoFd+1Hx0NZrw1B6vOsqem+cZeNiTZYBCwelC2YA20fnuzmI7mMcVFhqOr219votHmfnnFCB4rA1QcbPgp29S4gc0VCIAAA=",
+      "source": "it-studio-event.jpg"
+    },
+    "group-stretch": {
+      "id": "group-stretch",
+      "label": "A group stretching session in front of the wings mural",
+      "width": 1600,
+      "height": 1200,
+      "widths": [
+        480,
+        800,
+        1280,
+        1600
+      ],
+      "base": "/media/img/group-stretch",
+      "placeholder": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBQCdASoUABAAPu1iqU2ppaOiMAgBMB2JbACdMoKA1+juGNf472/7uS/qoGYw0QYrdODx+1gAyyYskdDNaJEXZtUosimTU1s3T/+K2djZ78TZauoreyjUVwh6Or21K6f92Mmm/nP/HfDVN4VvShc3MNQD/Y5Hm6lJxRpzeIAzftbbvVQ+4HvUrqG4O9Suobg6vjF/ven1ya7rmRoAAA==",
+      "source": "it-group-stretch.jpg"
+    },
+    "treadmills": {
+      "id": "treadmills",
+      "label": "Treadmills along the window",
+      "width": 1200,
+      "height": 1600,
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "base": "/media/img/treadmills",
+      "placeholder": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoUABoAPuVep02pJSOiN/VYASAciWMAyywLzpbKU6JjEWiicJrLQAD0Rk3zdWOlmhuKwrmwvUbu2+U2QJvfUOhASoX6vsMoRFq4mYJ8nGEuPhU0lsNirREYfWQ0DmlK2iY3ykHK+hee12CBL2g9dcMeJRcUOZ/+MgAAAA==",
+      "source": "it-treadmills-window.jpg"
+    },
+    "spin-bikes": {
+      "id": "spin-bikes",
+      "label": "Spin bikes and a stability ball",
+      "width": 1536,
+      "height": 2048,
+      "widths": [
+        480,
+        800,
+        1280,
+        1536
+      ],
+      "base": "/media/img/spin-bikes",
+      "placeholder": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwBACdASoUABoAPt1Wpk2opKOiN/qoARAbiWUAv+wbY3r+M3qBcJLOlT79QhuYgAAA+0Nk3VMCV4KznD+WvAY4bqWkCj2688VAj5xxVgL8XKVWSoPZZLOoUPZJum/dQSSqJPYt28L2NygM/OWrVXnRLdvOkQPCd6HSAA==",
+      "source": "it-spin-bikes.jpg"
+    },
+    "cross-trainer": {
+      "id": "cross-trainer",
+      "label": "Cross-trainer by the window",
+      "width": 800,
+      "height": 1066,
+      "widths": [
+        480,
+        800
+      ],
+      "base": "/media/img/cross-trainer",
+      "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACwBACdASoUABoAPu1srVEppaQiqAqpMB2JZwDKAAszdwP5y7lQwLoxGkk49DgAAP7x9qFY8Th3onpc0LZ4uhU9Qsts8WKlGsPQXtd00tt9g0F2D+z5/bOpiKG/n1V1TDFbfVBGnNLJEaeSFLhDkmC+ChxDihuQiUHj8ZuH4AA=",
+      "source": "it-cross-trainer.jpg"
+    },
+    "cable": {
+      "id": "cable",
+      "label": "Cable tower with the red T-plate",
+      "width": 1536,
+      "height": 2048,
+      "widths": [
+        480,
+        800,
+        1280,
+        1536
+      ],
+      "base": "/media/img/cable",
+      "placeholder": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwBACdASoUABoAPu1srlCppiQiqAqpMB2JZQDGfA3dpa3m0WorWnh8jg7E9TYAAM4iLziVjd8GOnt6qYQ4O6RGLwLDK/yJLccAWmt9ATKkbE3YT3OPnavJNPkGNknodc4aBDJvVRCgKbtT6MD8VcRt92uAAA==",
+      "source": "it-cable.jpg"
+    },
+    "member-curls": {
+      "id": "member-curls",
+      "label": "A member curling dumbbells by the window",
+      "width": 1536,
+      "height": 2048,
+      "widths": [
+        480,
+        800,
+        1280,
+        1536
+      ],
+      "base": "/media/img/member-curls",
+      "placeholder": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBQCdASoUABoAPt1YpU2opSOiN/qoARAbiWcAzNAeaxFyTvxNkK2m705Us1x6hkAAAP7kCprBi/+lwme5+N0ICuEPcY2SuR5dBMBiMvpXb+YGtZopGyAnWz6b5HhvWWetMGxE4LVMUM0C6BeP5lm58ciq0nqcMgA=",
+      "source": "it-member-curls.jpg"
+    },
+    "plates": {
+      "id": "plates",
+      "label": "Red bumper plates on the rack",
+      "width": 800,
+      "height": 1066,
+      "widths": [
+        480,
+        800
+      ],
+      "base": "/media/img/plates",
+      "placeholder": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwBACdASoUABoAPt1apU2opSOiN/qoARAbiWMAxNghcbCYTf5Z4hUI2izA/qZAAPjaZiDyUYVOWwf2M3FHppYkuw50QtBrFkCkeHB87oqr/wZbcS/Suti5oUKrdzmdVTqyetKIWwXwae9MwBx4vxFY+QAzxbTlLLAAAA==",
+      "source": "it-plates.jpg"
+    },
+    "dumbbells-red": {
+      "id": "dumbbells-red",
+      "label": "Dumbbell rack under red light",
+      "width": 720,
+      "height": 1280,
+      "widths": [
+        480,
+        720
+      ],
+      "base": "/media/img/dumbbells-red",
+      "placeholder": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADwBQCdASoUACQAPu1mq08ppaOiMBVaqTAdiWYAtOgGplZcVIdYxNl0lFCCAu6ug+NyigozOlVlgAD6ZuDObX7ql1PFZwTLQlQZ2IP3J0QfTK+nwGZqPsNICVZG8Uph1GuqUJGZtDAIAmRU8q/wMalS6av82E+qqi66soCE8UC9GncIugyxbS+CC79LAx7a2BJSup5L7ha9o0RBsJ4gABxwBHMAAA==",
+      "source": "it-dumbbells-red.jpg"
+    },
+    "wings-mural": {
+      "id": "wings-mural",
+      "label": "THE IRON TEMPLE wings mural",
+      "width": 800,
+      "height": 600,
+      "widths": [
+        480,
+        800
+      ],
+      "base": "/media/img/wings-mural",
+      "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACQBQCdASoUABAAPu1iqU2ppaOiMAgBMB2JbACxCYCNZ/oBhmf+A9v+7kv6qBUdB6u2+J+kAADf6Brrbr8gyqGVxGRPUUZerCtZmorpFxqK4rAb00Uzq0f572pv56cwrmx4Rq+XpQubmHbG8dMabqaGm8/dvUiKDopDQmL26pCRc480JFzh7fZsjBEv6IFumCAAAA==",
+      "source": "it-wings-mural.jpg"
+    },
+    "logo-wall": {
+      "id": "logo-wall",
+      "label": "A member at The Iron Temple graffiti wall",
+      "width": 640,
+      "height": 1344,
+      "widths": [
+        480,
+        640
+      ],
+      "base": "/media/img/logo-wall",
+      "placeholder": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACwBQCdASoUACoAPu1kq04ppaQiKqwBMB2JZACdMoM9MAeEj5T3XdnDX0YNGLOhGmwx2c9ULIgA8gXiN5qe+RA0dBKxtPYwZdrLsEaGzimw4SOUIffKCXLge6R8+ccKdmlazGkn8QoC0CADTFW2SOEM1J27k7Lhajc8VRaeipQnYIRF09c0CspNYemXZlvzwGrwlOYeb3cOBXXH0JPde8HnW5ongRjB2qjDlLQlDObPJwAceoBmqwIAAAA=",
+      "source": "it-logo-wall.jpg"
+    },
+    "logo-white": {
+      "id": "logo-white",
+      "label": "The Iron Temple shield logo",
+      "width": 512,
+      "height": 512,
+      "widths": [
+        480,
+        512
+      ],
+      "base": "/media/img/logo-white",
+      "placeholder": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQBQCdASoUABQAPu1crU2ppKSiMBgMATAdiUAYnlwGCAfoB7/92AAL5AJkrbuxOQ7ZzS5MaAD+83Uv88QoRQH91yorCQTzXJJqODXCMJfn2H67KW0L8mzzwqHl1j7eo2kfArUNJmYYBPgAAAA=",
+      "source": "it-logo-white.jpg"
+    },
+    "gta-poster": {
+      "id": "gta-poster",
+      "label": "The Iron Temple poster: we follow a different path",
+      "width": 1440,
+      "height": 1798,
+      "widths": [
+        480,
+        800,
+        1280,
+        1440
+      ],
+      "base": "/media/img/gta-poster",
+      "placeholder": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBQCdASoUABgAPu1or1CppaQiqAqpMB2JZgCdHXi8QD1/wCmACye8jVHJi/AT4L2K8xwA/qn6ntVrUBqOlTWCG07Z+eqsXgSJ69M4z/KS2aHa/lJa8/wnPzqtXLN4xqyEJ9kZ+sUMdycqIzhpRiTYA/2nro35v55k8kPBNapTOf8IrxRnFLnOMrigQ1lXey26IHgeR+4OAAAA",
+      "source": "it-gta-poster.jpg"
+    },
+    "st-tower-portrait": {
+      "id": "st-tower-portrait",
+      "label": "IB Tower with the COMING SOON and PRE-SALE LIVE banners",
+      "width": 1536,
+      "height": 2048,
+      "widths": [
+        480,
+        800,
+        1280,
+        1536
+      ],
+      "base": "/media/img/st-tower-portrait",
+      "placeholder": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwBACdASoUABoAPu1qq08ppiOiMBgIATAdiWcAw3APG5BjnVFu6IbUhbzVndoM6cAA/tgHUHgInau6FYtkljgmf0gmKd68Nowm6+4i4Vxk7oCPRW6zVYjEdLmib9ei7GhJUNORYqYshKV/5sINdgGiAAAAAA==",
+      "source": "st-tower-portrait.jpg"
+    },
+    "st-tower-wide": {
+      "id": "st-tower-wide",
+      "label": "IB Tower on Sahastradhara Road",
+      "width": 1536,
+      "height": 2048,
+      "widths": [
+        480,
+        800,
+        1280,
+        1536
+      ],
+      "base": "/media/img/st-tower-wide",
+      "placeholder": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwBQCdASoUABoAPu1gqk4ppSQiMBgMATAdiWUAw6wQ3oJbrsKxHSpFOWORRc3ym1yhYAD+rtE4MZrZSC2qRfP52UNV9m7rmUp89x/+nTU/AtT4MDRFVl+6BWOVnscPnfFwQva592oAAA==",
+      "source": "st-tower-wide.jpg"
+    },
+    "st-tent": {
+      "id": "st-tent",
+      "label": "The Iron Temple pre-sale tent",
+      "width": 1536,
+      "height": 2048,
+      "widths": [
+        480,
+        800,
+        1280,
+        1536
+      ],
+      "base": "/media/img/st-tent",
+      "placeholder": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBQCdASoUABoAPuFcp02opSOiMAwBEBwJZQDIyoAC8N1phpc/sTqjouNSZNQUmaO+yPwA/jGJS8SGCGgTRuV5g3F5EKj/Fwy/MrgDbmbaphG0MK4aINtnA4JKpIS7RggR0jVj8yWdJvwAslPnYk4DMxbxiuF5ZVks8AAA",
+      "source": "st-presale-tent.jpg"
+    },
+    "st-founding-1": {
+      "id": "st-founding-1",
+      "label": "Founding Member poster, Sahastradhara Road",
+      "width": 1122,
+      "height": 1402,
+      "widths": [
+        480,
+        800,
+        1122
+      ],
+      "base": "/media/img/st-founding-1",
+      "placeholder": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBgCdASoUABgAPu1mqk+ppSOiMBgIATAdiWYAsP8gH6Ae/+AeiKKsy/Fef8zKktZS9JV7zf2ZNBgA/uy84imu0BVF0ZMNH3iJ3RKm+eObeTH/QLEW9cuYLyKHqXQt9Wne4JtdO0S360T2W2tFJOO+PcH/c3ScRQx14WTnU9+Y5VH0owBwf8g5r15sQAAA",
+      "source": "st-founding-1.jpg"
+    },
+    "st-founding-2": {
+      "id": "st-founding-2",
+      "label": "Founding Member poster, Sahastradhara Road",
+      "width": 1122,
+      "height": 1402,
+      "widths": [
+        480,
+        800,
+        1122
+      ],
+      "base": "/media/img/st-founding-2",
+      "placeholder": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABQBgCdASoUABgAPu1osFAppaSiqAqpMB2JZgCdEyAfoB7/4B6GqfQ0nXod6gfL/jY6msqW4zqF5Kx6AAD+7L1+sxFgUvDasjoF7DUqB11K9fZzaHdrBt0TOORzJus2NHMm6y2vjMNOa3yMeGZZDk+NaiQ73/I45jWrktOSPGZHtM4XUiTUGQNLAL8rlsPOsftKigAA",
+      "source": "st-founding-2.jpg"
+    }
+  },
+  "backgrounds": {},
+  "unmapped": []
+}

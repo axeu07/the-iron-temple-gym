@@ -1,0 +1,84 @@
+/*
+ * Phone-only compaction (≤767px). Imported last (from page.tsx), and every selector is prefixed with #main
+ * so it beats the #id rules in compact-tail.css and the component stylesheets. Tablet/desktop are untouched.
+ *  - tighter vertical rhythm for every section (padding, heading gaps, heading size)
+ *  - smaller Programs cards, Boxing block + clip, trial-pass form
+ *  - Plans: cards become a horizontal swipe row (scroll-snap)
+ */
+@media (max-width: 767px) {
+  /* ── shared section rhythm ── */
+  #main .section { min-height: 0; padding-block: 44px; }
+  #main .section-head { margin-bottom: 18px; }
+  #main .section-head::after { width: 56px; margin-top: 14px; }
+  #main .h-mega,
+  #main .h-display { font-size: clamp(1.9rem, 9vw, 2.6rem); line-height: 0.92; }
+  #main .lede { margin-top: 10px; font-size: 14.5px; }
+  #main .ghost-num { font-size: 5.5rem; }
+
+  /* ── 03 Programs: smaller scroll cards, shorter photos ── */
+  #main .programs .pg-intro { padding-top: 44px; }
+  #main .programs .pg-intro .pg-hud { padding: 12px 0 8px; }
+  #main .programs .pg-list { gap: 22px; padding-bottom: 16px; }
+  #main .programs .pg-stage .pg-card { width: min(68vw, 280px); padding: 14px 12px 16px; }
+  #main .programs .pg-stage .pg-media,
+  #main .programs .pg-media { aspect-ratio: 4 / 3.4; height: auto; margin-bottom: 8px; }
+  #main .programs .pg-no { margin-top: 8px; }
+  #main .programs .pg-stage .pg-card h3 { font-size: 20px; }
+  #main .programs .pg-stage .pg-card p:not(.pg-no) { font-size: 13px; }
+
+  /* ── 04 Boxing: less copy on phones (the intro paragraph goes; the point cards keep their lines) ── */
+  #main .boxing .section-head .lede { display: none; }
+  #main .boxing .ken-actions .btn { min-height: 42px; padding: 9px 18px; font-size: 14px; }
+  /* phones: no point cards, just the shadow-boxing clip, centred */
+  #main .boxing .ken-card { display: none; }
+  #main .boxing .hp-viewport { overflow: visible; scroll-snap-type: none; }
+  #main .boxing .ken-track { width: auto; justify-content: center; padding-block: 4px 0; }
+  #main .boxing .ken-shot.ken-shot-clip { width: min(74vw, 300px); }
+
+  /* ── 11 Book: smaller trial pass (inputs keep 16px text so iOS doesn't zoom) ── */
+  #main .book .ticket { grid-template-columns: 28px 1fr; }
+  #main .book .ticket-stub { padding: 10px 0; }
+  #main .book .ticket-stub span[lang="hi"] { font-size: 12px; letter-spacing: 0.2em; }
+  #main .book .ticket-stub span { font-size: 8px; }
+  /* two columns: name + mobile side by side, date + time side by side, everything else full width */
+  #main .book .ticket-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 12px 12px 12px; gap: 8px 8px; }
+  #main .book .ticket-body > * { grid-column: 1 / -1; min-width: 0; }
+  #main .book .ticket-body > .field:nth-child(2),
+  #main .book .ticket-body > .field:nth-child(3) { grid-column: auto; }
+  #main .book .field-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+  #main .book .ticket-title { font-size: 20px; padding-right: 48px; }
+  #main .book .ticket-title span { font-size: 10px; }
+  #main .book .field { gap: 3px; min-width: 0; }
+  #main .book .field label { font-size: 9px; letter-spacing: 0.08em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #main .book .field input,
+  #main .book .field select { width: 100%; min-width: 0; min-height: 36px; padding: 5px 10px; border-radius: 6px; font-size: 16px; }
+  #main .book .field-err { font-size: 11px; }
+  #main .book .ticket-send { min-height: 40px; padding: 8px 16px; font-size: 13px; }
+  #main .book .ticket-note { font-size: 10.5px; }
+  #main .book .hanko { right: 10px; top: 10px; transform: scale(0.6); transform-origin: top right; }
+  #main .book .bk-slot-window { padding-bottom: 16px; }
+
+  /* ── 08 Proof (reviews + progress): smaller rating rings (review cards are styled in results.css) ── */
+  #main .proof .pf-numbers { gap: 12px 16px; margin-bottom: 20px; }
+  #main .proof .pf-num dd { width: min(100%, 112px); font-size: 28px; }
+  #main .proof .pf-num dt { margin-top: 6px; font-size: 10px; }
+  #main .proof .pf-note { margin-top: 12px; }
+
+  /* ── 10 Visit: shorter map, tighter address card ── */
+
+  /* ── 10 Plans: swipe left ↔ right ── */
+  #main .plans .pl-cards {
+    display: flex; gap: 12px; align-items: stretch;
+    overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none;
+    margin-inline: calc(-1 * var(--gutter)); padding: 8px var(--gutter) 14px; scroll-padding-inline: var(--gutter);
+  }
+  #main .plans .pl-cards::-webkit-scrollbar { display: none; }
+  #main .plans .pl-grid { display: contents; }
+  #main .plans .pl-card { flex: none; width: min(78vw, 300px); scroll-snap-align: start; padding: 18px 16px; gap: 8px; }
+  #main .plans .pl-card h3 { font-size: 22px; }
+  #main .plans .pl-card .btn { min-height: 42px; padding: 9px 16px; font-size: 14px; }
+  #main .plans .pl-layout::after {
+    content: "Swipe for more plans →"; display: block; margin-top: 4px;
+    font-family: var(--ff-mono), monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ash);
+  }
+}

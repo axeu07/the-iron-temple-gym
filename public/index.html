@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Iron Temple — Forged Daily</title>
+  <meta name="description" content="Strength gym with live floor occupancy, class booking and a member leaderboard.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- Announcement bar (live) -->
+  <div class="announce" id="announce" hidden><span class="dot"></span><span id="announce-text"></span></div>
+
+  <header class="nav">
+    <a class="brand" href="#top">THE IRON <b>TEMPLE</b></a>
+    <span class="status" id="open-status">…</span>
+    <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav id="site-nav">
+      <a href="#classes">Classes</a>
+      <a href="#traffic">Busy Times</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#board">Leaderboard</a>
+      <a href="#join" class="btn btn-sm">Join</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO + LIVE OCCUPANCY -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> Live from the floor · <span id="clock">--:--</span></p>
+        <h1>Forged<br>daily.</h1>
+        <p class="lead">Barbells, platforms, and coaches who care about how you move. Check the crowd before you come in, then book your class.</p>
+        <div class="cta"><a href="#join" class="btn">Start training</a><a href="#classes" class="btn btn-ghost">Book a class</a></div>
+      </div>
+      <div class="gauge-card" aria-live="polite">
+        <div class="gauge" id="gauge" style="--pct:0">
+          <div class="gauge-inner">
+            <strong id="occ-count">--</strong>
+            <span>lifters inside</span>
+          </div>
+        </div>
+        <p class="gauge-meta"><span id="occ-label">Connecting…</span> · capacity <span id="occ-cap">--</span></p>
+        <p class="viewers"><span id="viewers">0</span> people looking at this page right now</p>
+      </div>
+    </section>
+
+    <!-- LIVE FEED TICKER -->
+    <section class="ticker" aria-label="Live activity">
+      <span class="ticker-tag">LIVE</span>
+      <ul id="feed"></ul>
+    </section>
+
+    <!-- CLASSES -->
+    <section id="classes" class="block">
+      <div class="block-head">
+        <h2>Classes</h2>
+        <div class="days" id="day-tabs" role="tablist"></div>
+      </div>
+      <div class="class-list" id="class-list"></div>
+    </section>
+
+    <!-- BUSY TIMES -->
+    <section id="traffic" class="block">
+      <div class="block-head">
+        <h2>Busy times today</h2>
+        <p class="muted"><span class="key key-fc"></span> typical <span class="key key-act"></span> live today</p>
+      </div>
+      <div class="bars" id="bars"></div>
+    </section>
+
+    <!-- COACHES -->
+    <section id="coaches" class="block">
+      <div class="block-head"><h2>Coaches</h2></div>
+      <div class="grid" id="trainers"></div>
+    </section>
+
+    <!-- LEADERBOARD -->
+    <section id="board" class="block">
+      <div class="block-head"><h2>PR Leaderboard</h2><p class="muted">Updates live as members hit new personal records</p></div>
+      <ol class="board" id="leaderboard"></ol>
+    </section>
+
+    <!-- PLANS + JOIN -->
+    <section id="join" class="block">
+      <div class="block-head"><h2>Membership</h2></div>
+      <div class="grid plans" id="plans"></div>
+      <form class="form" id="join-form">
+        <h3>Claim your free first week</h3>
+        <div class="row">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        </div>
+        <label>Plan<select name="plan" id="plan-select"></select></label>
+        <label>Your goal (optional)<textarea name="goal" rows="2" maxlength="300"></textarea></label>
+        <button class="btn" type="submit">Join the Temple</button>
+        <p class="form-msg" id="join-msg" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div><b>THE IRON TEMPLE</b><br><span id="f-address"></span><br><span id="f-phone"></span></div>
+    <table class="hours" id="hours"></table>
+  </footer>
+
+  <!-- Booking dialog -->
+  <dialog id="book-dialog">
+    <form method="dialog" class="form" id="book-form">
+      <h3 id="book-title">Book class</h3>
+      <p class="muted" id="book-meta"></p>
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <div class="row">
+        <button class="btn" value="book" type="submit">Confirm booking</button>
+        <button class="btn btn-ghost" value="cancel" type="button" id="book-close">Close</button>
+      </div>
+      <p class="form-msg" id="book-msg" role="status"></p>
+    </form>
+  </dialog>
+
+  <div class="conn" id="conn" hidden>Reconnecting to live feed…</div>
+  <script src="/app.js"></script>
+</body>
+</html>
